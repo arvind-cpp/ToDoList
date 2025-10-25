@@ -14,7 +14,7 @@ const ToDoItem = ({ item, onDelete }: { item: string; onDelete: () => void }) =>
     <View style={styles.todoItem}>
       <Text style={styles.todoText}>{item}</Text>
       <TouchableOpacity onPress={onDelete}>
-        <Text style={styles.deleteButton}>❌</Text>
+        <Text style={styles.deleteButton}>Delete</Text>
       </TouchableOpacity>
     </View>
   );
@@ -40,7 +40,7 @@ const App = () => {
     <SafeAreaView style={styles.container}>
       <Text style={styles.title}>📝 Simple To-Do List</Text>
 
-      {/* Input + Add Button */}
+      {}
       <View style={styles.inputContainer}>
         <TextInput
           placeholder="Enter a new task..."
@@ -53,7 +53,7 @@ const App = () => {
         </TouchableOpacity>
       </View>
 
-      {/* Task List */}
+      {}
       <FlatList
         data={tasks}
         keyExtractor={(_, index) => index.toString()}
